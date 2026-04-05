@@ -54,7 +54,8 @@
 
 <div class="form-container">
   <h2>Flight Signup</h2>
-  <form action="https://formsubmit.co/vamsfs.support@gmail.com" method="POST">
+  <form action="https://formsubmit.co/vamsfs.support@gmail.com
+" method="POST">
 
     <input type="text" name="name" placeholder="Full Name" required>
     <input type="email" name="email" placeholder="Email" required>
@@ -64,12 +65,13 @@
     <!-- NEW DISCORD FIELD -->
     <input type="text" name="discord" placeholder="Discord Username (e.g. user#1234)" required>
 
-    <select name="aircraft" required>
-      <option value="">Select Aircraft</option>
-      <option value="737">Boeing 737</option>
-      <option value="777">Boeing 777</option>
-      <option value="A320">Airbus A320</option>
-    </select>
+    <!-- MULTI-AIRCRAFT SELECTION -->
+    <label style="font-size:14px;">Select Aircraft (you can choose multiple):</label>
+    <div style="text-align:left; margin-top:8px;">
+      <label><input type="checkbox" name="aircraft[]" value="737"> Boeing 737</label><br>
+      <label><input type="checkbox" name="aircraft[]" value="777"> Boeing 777</label><br>
+      <label><input type="checkbox" name="aircraft[]" value="A320"> Airbus A320</label>
+    </div>
 
     <!-- Hidden settings -->
     <input type="hidden" name="_captcha" value="false">
